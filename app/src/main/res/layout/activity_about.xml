@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:fillViewport="true"
+    android:background="#F5F9FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="24dp"
+        android:paddingRight="24dp"
+        android:paddingTop="25dp"
+        android:paddingBottom="90dp">
+
+        <TextView
+            android:id="@+id/tvAboutPageTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About Watt's Next"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/tvStudentInfoTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Student Information"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:id="@+id/layoutStudentCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/student_card_bg"
+            android:layout_marginBottom="24dp">
+
+            <ImageView
+                android:id="@+id/imgStudent"
+                android:layout_width="105dp"
+                android:layout_height="125dp"
+                android:src="@drawable/my_photo"
+                android:scaleType="centerCrop"
+                android:layout_marginRight="14dp"
+                android:contentDescription="Student picture" />
+
+            <TextView
+                android:id="@+id/tvStudentInfo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Full Name:\nNUR KHALEDA BINTI AZHAR\n\nStudent ID:\n2025119693\n\nCourse:\nICT602 Mobile Technology and Development"
+                android:textSize="14sp"
+                android:textColor="#333333" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvAppNameTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Watt's Next"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvAppDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Watt's Next is a mobile application developed to estimate monthly electricity bills based on electricity unit usage and rebate percentage. The application calculates the total charges and final cost, then allows users to save the bill record into a local database for future reference."
+            android:textSize="15sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:id="@+id/tvInstructionTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="\How to Use Watt's Next ?"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvHowToUse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Select a month from the dropdown list.\n2. Enter electricity unit used between 1 and 1000 kWh.\n3. Choose rebate percentage using the slider.\n4. Tap Calculate Bill to display the total charges and final cost.\n5. Tap Save Bill if you want to store the record.\n6. Tap Clear to reset the input and output.\n7. Tap View Saved Bills to see previous bill records.\n8. Tap a saved record to view, edit, or delete its details."
+            android:textSize="15sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:id="@+id/tvWebsiteTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Application Website"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvGithubUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="https://github.com/khaleda-azhar/wattsnext"
+            android:textSize="15sp"
+            android:textColor="#0D47A1"
+            android:autoLink="web"
+            android:linksClickable="true"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:id="@+id/tvCopyright"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Copyright © 2026 NUR KHALEDA BINTI AZHAR. All rights reserved."
+            android:textSize="13sp"
+            android:textColor="#666666"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnBackAbout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="50dp"
+            android:text="Back to Calculator"
+            android:background="@drawable/rounded_button"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+</ScrollView>
